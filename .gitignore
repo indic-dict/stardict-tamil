@@ -7,7 +7,7 @@
 *.babylon_final
 
 # The below is problematic. Let's keep checking them in till we have a better solution.
-#*.tar.gz
+*.tar.gz
 
 # But not these files...
 !en-head/apte-bi/*
